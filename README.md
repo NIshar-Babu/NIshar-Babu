@@ -2,7 +2,7 @@
 
 # Nishar Babu
 
-**Final-Year B.Tech ECE Student** · **VIT Bhopal University** *(2023–2027, expected)*  
+**Final-Year B.Tech ECE Student** · **VIT Bhopal University** *(2023–2027, expected)*
 Purnia, Bihar, India · [hussainthnishar@gmail.com](mailto:hussainthnishar@gmail.com)
 
 [![YouTube](https://img.shields.io/badge/YouTube-@TinkerVolt-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@TinkerVolt)
@@ -12,7 +12,7 @@ Purnia, Bihar, India · [hussainthnishar@gmail.com](mailto:hussainthnishar@gmail
 ---
 
 ## About Me
-I am a final-year B.Tech Electronics and Communication Engineering (ECE) student at VIT Bhopal University (2023–2027, expected). I build, repair, and document practical analog, power, and sensor-based electronics circuits on my YouTube channel [@TinkerVolt](https://www.youtube.com/@TinkerVolt).
+Final-year B.Tech Electronics and Communication Engineering (ECE) student at VIT Bhopal University (Sep 2023 – May 2027, expected) with hands-on experience in power supply repair, linear voltage regulation, transistor circuits, and hardware prototyping, supported by MATLAB signal processing training and an AI & Speech Processing internship. I build and document practical electronics and power prototypes on YouTube ([@TinkerVolt](https://www.youtube.com/@TinkerVolt)).
 
 **Target Roles:** Graduate Engineer Trainee · Electronics / Hardware Engineer · Embedded and IoT Engineer
 
@@ -33,12 +33,13 @@ I am a final-year B.Tech Electronics and Communication Engineering (ECE) student
 ---
 
 ## Technical Skills
-- **Hardware & Power Electronics:** Rectifier & Power Supply Repair, Linear Voltage Regulation (`LM317T`), Discrete Transistor Switching & Oscillator Circuits, LDR/Solar Sensor Switching, Toroid Winding & Bench Prototyping
-- **Test & Assembly:** Digital Multimeter Diagnostics (Diode, Continuity & Voltage Testing), Through-Hole & Point-to-Point Soldering, Perfboard Prototyping
-- **Software & Core Engineering:** MATLAB & Signal Processing (Filtering, Spectral & Time-Frequency Analysis), Internet of Things (IoT) Fundamentals, Computer Networking Fundamentals, AI & Speech Processing (Internship)
+- **Electronics & Power:** Rectifier and power supply repair, linear voltage regulation (LM317T), transistor switching and oscillator circuits, DC-DC step-up circuits, LDR and solar switching, toroid winding
+- **Test & Assembly:** Digital multimeter diagnostics, through-hole and point-to-point soldering, perfboard prototyping, component salvage
+- **Signal Processing & Software:** MATLAB, signal generation and resampling, spectral and time-frequency analysis, filter design, AI and speech processing
+- **IoT & Networking:** Internet of Things fundamentals, computer networking fundamentals
 
 ## Experience
-- **AI & Speech Processing Intern** — **ScalePBG** *(4 May 2026 – 4 July 2026)*  
+- **AI & Speech Processing Intern** — **ScalePBG** *(4 May 2026 – 4 July 2026)*
   Certificate ID: `8a85f006-26e5-4b5c-b37c-8b6a44e76b02` · [Verify](https://scalepbg.com/verify/8a85f006-26e5-4b5c-b37c-8b6a44e76b02)
 
 ## Certifications
