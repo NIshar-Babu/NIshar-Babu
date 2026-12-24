@@ -1,33 +1,49 @@
-<img src="nishar_babu.jpg" alt="Nishar Babu" width="160" align="right" />
+<img src="nishar_babu.jpg" alt="Nishar Babu" width="150" align="right" />
 
 # Nishar Babu
 
-**Final-Year B.Tech ECE Student** | **VIT Bhopal University** (2023–2027, expected)  
-Purnia, Bihar, India · [hussainthnishar@gmail.com](mailto:hussainthnishar@gmail.com) · [YouTube (@TinkerVolt)](https://www.youtube.com/@TinkerVolt) · [LinkedIn](https://www.linkedin.com/in/nishar-hussain-386725402/)
+**Final-Year B.Tech ECE Student** · **VIT Bhopal University** *(2023–2027, expected)*  
+Purnia, Bihar, India · [hussainthnishar@gmail.com](mailto:hussainthnishar@gmail.com)
+
+[![YouTube](https://img.shields.io/badge/YouTube-@TinkerVolt-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@TinkerVolt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nishar%20Babu-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishar-babu-386725402/)
+[![Email](https://img.shields.io/badge/Email-hussainthnishar%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:hussainthnishar@gmail.com)
+
+---
 
 ## About Me
-I am a final-year B.Tech Electronics and Communication Engineering (ECE) student at VIT Bhopal University (2023–2027, expected). I build and document practical analog, power, and sensor-based electronics circuits on my YouTube channel [@TinkerVolt](https://www.youtube.com/@TinkerVolt), and I am seeking entry-level opportunities as a **Graduate Engineer Trainee**, **Electronics / Hardware Engineer**, or **Embedded and IoT Engineer**.
+I am a final-year B.Tech Electronics and Communication Engineering (ECE) student at VIT Bhopal University (2023–2027, expected). I build, repair, and document practical analog, power, and sensor-based electronics circuits on my YouTube channel [@TinkerVolt](https://www.youtube.com/@TinkerVolt).
 
-## Skills
-- **Hardware & Power Electronics:** Rectifier & Power Supply Repair, Linear Voltage Regulation (LM317T), Discrete Transistor Switching & Oscillator Circuits, LDR/Solar Sensor Switching, Toroid Winding & Bench Prototyping
-- **Test & Assembly:** Digital Multimeter Diagnostics (Diode, Continuity & Voltage Probing), Through-Hole & Point-to-Point Soldering, Perfboard Prototyping
+**Target Roles:** Graduate Engineer Trainee · Electronics / Hardware Engineer · Embedded and IoT Engineer
+
+---
+
+## Featured Hardware Showcase
+
+| [Home Theatre PSU Repair](https://github.com/NIshar-Babu/home-theatre-psu-repair) | [Solar Smart Street Light](https://github.com/NIshar-Babu/solar-smart-street-light) | [LM317T Adjustable Regulator](https://github.com/NIshar-Babu/lm317t-adjustable-regulator) |
+| :---: | :---: | :---: |
+| <img src="https://github.com/NIshar-Babu/home-theatre-psu-repair/raw/main/home-theatre_output.jpg" width="210" alt="Home Theatre PSU Repair" /> | <img src="https://github.com/NIshar-Babu/solar-smart-street-light/raw/main/solar-street-light_output.jpg" width="210" alt="Solar Smart Street Light" /> | <img src="https://github.com/NIshar-Babu/lm317t-adjustable-regulator/raw/main/lm317t-regulator_output.jpg" width="210" alt="LM317T Regulator" /> |
+| Fault diagnosis & perfboard rectifier rebuild · [Video](https://www.youtube.com/shorts/V3ipkwj8jac) | Dual solar panel + LDR automatic ON/OFF · [Video](https://www.youtube.com/shorts/OA1UotaFEWQ) | Variable DC regulator with live DMM sweep · [Video](https://www.youtube.com/shorts/8VY9lIYR1Fw) |
+
+| [5-LED Transistor Chaser](https://github.com/NIshar-Babu/transistor-led-chaser) | [1.5V-to-9V DC-DC Booster](https://github.com/NIshar-Babu/dc-dc-voltage-booster-bd139) | [Electronics Mini-Projects](https://github.com/NIshar-Babu/electronics-mini-projects) |
+| :---: | :---: | :---: |
+| <img src="https://github.com/NIshar-Babu/transistor-led-chaser/raw/main/led-chaser_output.jpg" width="210" alt="5-LED Transistor Chaser" /> | <img src="https://github.com/NIshar-Babu/dc-dc-voltage-booster-bd139/raw/main/dc-dc-booster_output.jpg" width="210" alt="DC-DC Booster BD139" /> | <img src="https://github.com/NIshar-Babu/electronics-mini-projects/raw/main/lm317t-charger_output.jpg" width="210" alt="Electronics Mini-Projects" /> |
+| IC-less 5-stage BC547 chaser with preset · [Video](https://www.youtube.com/shorts/-3R3VLzjlbw) | Single AA cell boost with wound toroid · [Video](https://www.youtube.com/shorts/NziSlAwb8mY) | 5 additional bench prototypes & safety notes |
+
+---
+
+## Technical Skills
+- **Hardware & Power Electronics:** Rectifier & Power Supply Repair, Linear Voltage Regulation (`LM317T`), Discrete Transistor Switching & Oscillator Circuits, LDR/Solar Sensor Switching, Toroid Winding & Bench Prototyping
+- **Test & Assembly:** Digital Multimeter Diagnostics (Diode, Continuity & Voltage Testing), Through-Hole & Point-to-Point Soldering, Perfboard Prototyping
 - **Software & Core Engineering:** MATLAB & Signal Processing (Filtering, Spectral & Time-Frequency Analysis), Internet of Things (IoT) Fundamentals, Computer Networking Fundamentals, AI & Speech Processing (Internship)
 
 ## Experience
-- **AI & Speech Processing Intern** — ScalePBG *(4 May 2026 – 4 July 2026)*  
+- **AI & Speech Processing Intern** — **ScalePBG** *(4 May 2026 – 4 July 2026)*  
   Certificate ID: `8a85f006-26e5-4b5c-b37c-8b6a44e76b02` · [Verify](https://scalepbg.com/verify/8a85f006-26e5-4b5c-b37c-8b6a44e76b02)
-
-## Featured Projects
-1. **[Home Theatre Power Supply Repair & Custom Rectifier Rebuild](https://github.com/NIshar-Babu/home-theatre-psu-repair)** — Fault diagnosis of shorted rectifier diodes and custom perfboard rebuild ([YouTube Short](https://www.youtube.com/shorts/V3ipkwj8jac))
-2. **[Solar Smart Street Light with Automatic ON/OFF Circuit](https://github.com/NIshar-Babu/solar-smart-street-light)** — Dual solar panel, Li-ion storage, and LDR-transistor day/night switching ([YouTube Short](https://www.youtube.com/shorts/OA1UotaFEWQ))
-3. **[Adjustable Voltage Regulator Using LM317T & 1kΩ Potentiometer](https://github.com/NIshar-Babu/lm317t-adjustable-regulator)** — Bench-tested variable linear regulator with live multimeter sweep ([YouTube Short](https://www.youtube.com/shorts/8VY9lIYR1Fw))
-4. **[5-LED Transistor Chaser Circuit (IC-less)](https://github.com/NIshar-Babu/transistor-led-chaser)** — Discrete 5-stage BC547 LED chaser with 1k preset speed control ([YouTube Short](https://www.youtube.com/shorts/-3R3VLzjlbw))
-5. **[1.5V-to-9V DC–DC Voltage Booster Prototype (BD139)](https://github.com/NIshar-Babu/dc-dc-voltage-booster-bd139)** — Single AA cell boost prototype with wound ferrite toroid ([YouTube Short](https://www.youtube.com/shorts/NziSlAwb8mY))
-6. **[Electronics Mini-Projects](https://github.com/NIshar-Babu/electronics-mini-projects)** — Collection of 5 additional bench circuits (LM317T Li-Ion Charger, BD139 Mini Inverter, MJE3055T HV Booster, Square-Wave Transistor Inverter, and 5V Transformerless Power Supply documentation with safety warnings)
 
 ## Certifications
 - **The Bits and Bytes of Computer Networking** — Google (Coursera), 21 Aug 2026 · [Verify](https://coursera.org/verify/WVSUH1V8QIPK)
-- **Introduction to Internet of Things** — NPTEL (IIT Kharagpur), Jan–Apr 2025 (Elite, 70%)
+- **Introduction to Internet of Things** — NPTEL (IIT Kharagpur), Jan–Apr 2025 *(Elite, 70%)*
 - **Core Signal Processing Techniques in MATLAB** — MathWorks, 28 Mar 2025
 - **Signal Processing with MATLAB** — MathWorks, 7 Feb 2025
 - **MATLAB Fundamentals** — MathWorks, 20 Sep 2024
